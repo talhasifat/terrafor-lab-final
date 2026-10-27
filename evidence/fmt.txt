@@ -1,0 +1,2 @@
+Command: `terraform fmt -recursive`
+Result: completed successfully; no formatting changes were required.
